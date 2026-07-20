@@ -1,0 +1,618 @@
+{
+  "AdventureCards": [
+    {
+      "name": "Slavers",
+      "level": 1,
+      "attackValue": 6,
+      "lostMembers": 3,
+      "cosmicCredits": 5,
+      "flyDays": -1,
+      "frontPath": "/adventurecards/GT-cards_I_IT_01.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "Smugglers",
+      "level": 0,
+      "attackValue": 4,
+      "lostGoods": 2,
+      "goods": ["Yellow","Green","Blue"],
+      "flyDays": -1,
+      "frontPath":"/adventurecards/GT-cards_I_IT_012.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "Pirates",
+      "level": 1,
+      "attackValue": 5,
+      "cosmicCredits": 4,
+      "flyDays": -1,
+      "attacks": [0,1,0],
+      "attackOrientation": "North",
+      "frontPath":"/adventurecards/GT-cards_I_IT_013.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "Stardust",
+      "level": 0,
+      "flyDays": -1,
+      "frontPath":"/adventurecards/GT-cards_I_IT_014.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "OpenSpace",
+      "level": 0,
+      "frontPath":"/adventurecards/GT-cards_I_IT_015.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "OpenSpace",
+      "level": 1,
+      "frontPath":"/adventurecards/GT-cards_I_IT_016.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "OpenSpace",
+      "level": 1,
+      "frontPath":"/adventurecards/GT-cards_I_IT_017.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "OpenSpace",
+      "level": 1,
+      "frontPath":"/adventurecards/GT-cards_I_IT_018.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "MeteorSwarm",
+      "level": 0,
+      "meteors": [
+        {
+          "size": 2,
+          "orientation": "North"
+        },
+        {
+          "size": 1,
+          "orientation": "East"
+        },
+        {
+          "size": 1,
+          "orientation": "West"
+        }
+      ],
+      "frontPath":"/adventurecards/GT-cards_I_IT_019.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "MeteorSwarm",
+      "level": 1,
+      "meteors": [
+        {
+          "size": 1,
+          "orientation": "North"
+        },
+        {
+          "size": 1,
+          "orientation": "North"
+        },
+        {
+          "size": 1,
+          "orientation": "West"
+        },
+        {
+          "size": 1,
+          "orientation": "East"
+        },
+        {
+          "size": 1,
+          "orientation": "South"
+        }
+      ],
+      "frontPath":"/adventurecards/GT-cards_I_IT_0110.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "MeteorSwarm",
+      "level": 1,
+      "meteors": [
+        {
+          "size": 2,
+          "orientation": "North"
+        },
+        {
+          "size": 1,
+          "orientation": "North"
+        },
+        {
+          "size": 2,
+          "orientation": "North"
+        }
+      ],
+      "frontPath":"/adventurecards/GT-cards_I_IT_0111.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "Planets",
+      "level": 1,
+      "flyDays": -3,
+      "planets": [
+        [
+          "Red", "Green", "Blue", "Blue", "Blue"
+        ],
+        [
+          "Red", "Yellow", "Blue"
+        ],
+        [
+          "Red", "Blue", "Blue", "Blue"
+        ],
+        [
+          "Red", "Green"
+        ]
+      ],
+      "frontPath":"/adventurecards/GT-cards_I_IT_0112.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "Planets",
+      "level": 0,
+      "flyDays": -2,
+      "planets": [
+        [
+          "Red", "Red"
+        ],
+        [
+          "Red", "Blue", "Blue"
+        ],
+        [
+          "Yellow"
+        ]
+      ],
+      "frontPath":"/adventurecards/GT-cards_I_IT_0113.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "Planets",
+      "level": 1,
+      "flyDays": -3,
+      "planets": [
+        [
+          "Yellow", "Green", "Blue", "Blue"
+        ],
+        [
+          "Yellow", "Yellow"
+        ]
+      ],
+      "frontPath":"/adventurecards/GT-cards_I_IT_0114.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "Planets",
+      "level": 1,
+      "flyDays": -1,
+      "planets": [
+        [
+          "Green", "Green"
+        ],
+        [
+          "Yellow"
+        ],
+        [
+          "Blue", "Blue", "Blue"
+        ]
+      ],
+      "frontPath":"/adventurecards/GT-cards_I_IT_0115.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "CombatZone",
+      "level": 0,
+      "lostFlyDays": -3,
+      "lostMembers": 2,
+      "lostGoods": 0,
+      "checks": [
+        {
+          "type": "Astronauts"
+        },
+        {
+          "type": "Speed"
+        },
+        {
+          "type": "Power"
+        }
+      ],
+      "penalties": [
+        {
+          "type": "FlyDays"
+        },
+        {
+          "type": "Astronauts"
+        },
+        {
+          "type": "CannonFire"
+        }
+      ],
+      "attacks": [
+        {
+          "isBig": 0,
+          "orientation": "South"
+        },
+        {
+          "isBig": 1,
+          "orientation": "South"
+        }
+      ],
+      "frontPath":"/adventurecards/GT-cards_I_IT_0116.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "AbandonedShip",
+      "level": 1,
+      "cosmicCredits": 3,
+      "lostMembers": 2,
+      "flyDays": -1,
+      "frontPath":"/adventurecards/GT-cards_I_IT_0117.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "AbandonedShip",
+      "level": 0,
+      "cosmicCredits": 4,
+      "lostMembers": 3,
+      "flyDays": -1,
+      "frontPath":"/adventurecards/GT-cards_I_IT_0118.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "AbandonedStation",
+      "level": 0,
+      "goods": [
+        "Yellow","Green"
+      ],
+      "lostMembers": 5,
+      "flyDays": -1,
+      "frontPath":"/adventurecards/GT-cards_I_IT_0119.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "AbandonedStation",
+      "level": 1,
+      "goods": [
+        "Red", "Red"
+      ],
+      "lostMembers": 6,
+      "flyDays": -1,
+      "frontPath":"/adventurecards/GT-cards_I_IT_0120.jpg",
+      "backPath": "/adventurecards/GT-cards_I_IT_0121.jpg"
+    },
+
+    {
+      "name": "Slavers",
+      "level": 2,
+      "attackValue": 7,
+      "lostMembers": 4,
+      "cosmicCredits": 8,
+      "flyDays": -2,
+      "frontPath":"/adventurecards/GT-cards_II_IT_01.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "Pirates",
+      "level": 2,
+      "attackValue": 6,
+      "cosmicCredits": 7,
+      "flyDays": -2,
+      "attacks": [1,0,1],
+      "attackOrientation": "North",
+      "frontPath":"/adventurecards/GT-cards_II_IT_013.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "Smugglers",
+      "level": 2,
+      "attackValue": 8,
+      "lostGoods": 3,
+      "goods": [
+        "Red","Yellow","Yellow"
+      ],
+      "flyDays": -1,
+      "frontPath": "/adventurecards/GT-cards_II_IT_012.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "Stardust",
+      "level": 2,
+      "flyDays": -1,
+      "frontPath":"/adventurecards/GT-cards_II_IT_014.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name":"Epidemic",
+      "level": 2,
+      "frontPath":"/adventurecards/GT-cards_II_IT_015.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "OpenSpace",
+      "level": 2,
+      "frontPath":"/adventurecards/GT-cards_II_IT_016.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "OpenSpace",
+      "level": 2,
+      "frontPath":"/adventurecards/GT-cards_II_IT_017.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "OpenSpace",
+      "level": 2,
+      "frontPath":"/adventurecards/GT-cards_II_IT_018.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "MeteorSwarm",
+      "level": 2,
+      "meteors": [
+        {
+          "size": 1,
+          "orientation": "North"
+        },
+        {
+          "size": 1,
+          "orientation": "North"
+        },
+        {
+          "size": 2,
+          "orientation": "West"
+        },
+        {
+          "size": 1,
+          "orientation": "West"
+        },
+        {
+          "size": 1,
+          "orientation": "West"
+        }
+      ],
+      "frontPath":"/adventurecards/GT-cards_II_IT_019.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "MeteorSwarm",
+      "level": 2,
+      "meteors": [
+        {
+          "size": 2,
+          "orientation": "North"
+        },
+        {
+          "size": 2,
+          "orientation": "North"
+        },
+        {
+          "size": 1,
+          "orientation": "South"
+        },
+        {
+          "size": 1,
+          "orientation": "South"
+        }
+      ],
+      "frontPath":"/adventurecards/GT-cards_II_IT_0110.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "MeteorSwarm",
+      "level": 2,
+      "meteors": [
+        {
+          "size": 1,
+          "orientation": "North"
+        },
+        {
+          "size": 1,
+          "orientation": "North"
+        },
+        {
+          "size": 2,
+          "orientation": "East"
+        },
+        {
+          "size": 1,
+          "orientation": "East"
+        },
+        {
+          "size": 1,
+          "orientation": "East"
+        }
+      ],
+      "frontPath":"/adventurecards/GT-cards_II_IT_0111.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "Planets",
+      "level": 2,
+      "flyDays": -4,
+      "planets": [
+        ["Red", "Red", "Red", "Yellow"],
+        ["Red","Red","Green","Green"],
+        ["Red", "Blue", "Blue", "Blue", "Blue"]
+      ],
+      "frontPath":"/adventurecards/GT-cards_II_IT_0112.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "Planets",
+      "level": 2,
+      "flyDays": -3,
+      "planets":
+      [
+        [
+          "Red", "Red"
+        ],
+        [
+          "Green", "Green", "Green", "Green"
+        ]
+      ],
+      "frontPath":"/adventurecards/GT-cards_II_IT_0113.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+    {
+      "name": "Planets",
+      "level": 2,
+      "flyDays": -2,
+      "planets": [
+        [
+          "Red", "Yellow"
+        ],
+        [
+          "Yellow", "Green", "Blue"
+        ],
+        [
+          "Green", "Green"
+        ],
+        [
+          "Yellow"
+        ]
+      ],
+      "frontPath":"/adventurecards/GT-cards_II_IT_0114.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "Planets",
+      "level": 2,
+      "flyDays": -3,
+      "planets": [
+        ["Green", "Green", "Green", "Green"],
+        ["Yellow", "Yellow"],
+        ["Blue", "Blue", "Blue", "Blue"]
+      ],
+      "frontPath":"/adventurecards/GT-cards_II_IT_0115.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "CombatZone",
+      "level": 2,
+      "lostFlyDays": -4,
+      "lostMembers": 0,
+      "lostGoods": 3,
+      "checks": [
+        {
+          "type": "Power"
+        },
+        {
+          "type": "Speed"
+        },
+        {
+          "type": "Astronauts"
+        }
+      ],
+      "penalties": [
+        {
+          "type": "FlyDays"
+        },
+        {
+          "type": "Goods"
+        },
+        {
+          "type": "CannonFire"
+        }
+      ],
+      "attacks": [
+        {
+          "isBig": 0,
+          "orientation": "North"
+        },
+        {
+          "isBig": 0,
+          "orientation": "East"
+        },
+        {
+          "isBig": 1,
+          "orientation": "South"
+        },
+        {
+          "isBig": 0,
+          "orientation": "West"
+        }
+      ],
+      "frontPath":"/adventurecards/GT-cards_II_IT_0116.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "AbandonedShip",
+      "level": 2,
+      "cosmicCredits": 6,
+      "lostMembers": 4,
+      "flyDays": -1,
+      "frontPath":"/adventurecards/GT-cards_II_IT_0117.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "AbandonedShip",
+      "level": 2,
+      "cosmicCredits": 8,
+      "lostMembers": 5,
+      "flyDays": -2,
+      "frontPath":"/adventurecards/GT-cards_II_IT_0118.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "AbandonedStation",
+      "level": 2,
+      "goods": [
+        "Red", "Yellow"
+      ],
+      "lostMembers": 7,
+      "flyDays": -1,
+      "frontPath":"/adventurecards/GT-cards_II_IT_0119.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    },
+
+    {
+      "name": "AbandonedStation",
+      "level": 2,
+      "goods":
+      ["Yellow", "Yellow", "Green"],
+      "lostMembers": 8,
+      "flyDays": -2,
+      "frontPath":"/adventurecards/GT-cards_II_IT_0120.jpg",
+      "backPath": "/adventurecards/GT-cards_II_IT_0121.jpg"
+    }
+  ]
+}

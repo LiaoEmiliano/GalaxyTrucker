@@ -1,0 +1,39 @@
+
+#backGroundBoard{
+    -fx-background-image: url("/components/GT-new_tiles_16_for%20web157.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center,center;
+    -fx-alignment: center;
+}
+
+ #paneFlyBoard{
+    -fx-background-image: url("/cardboard/cardboard-5.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center,center;
+    -fx-background-size: contain;
+}
+.card-visual{
+    -fx-fill: url("/adventurecards/GT-cards_II_IT_0121.jpg");
+}
+
+.rocketRed{
+    -fx-fill: url("/cardboard/redRocket.png");
+}
+.Level2Shipboard{
+    -fx-background-image: url("/cardboard/cardboard-1b.jpg");
+    -fx-background-size: contain;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+}
+
+.rocketBlue{
+    -fx-fill: url("/cardboard/blueRocket.png");
+}
+
+.rocketGreen{
+    -fx-fill: url("/cardboard/greenRocket.png");
+}
+
+.rocketYellow{
+    -fx-fill: url("/cardboard/yellowRocket.png");
+}

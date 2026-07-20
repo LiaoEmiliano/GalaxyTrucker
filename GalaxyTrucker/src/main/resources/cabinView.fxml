@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<fx:root type="BorderPane" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <center>
+      <HBox prefHeight="620.0" prefWidth="1280.0" spacing="15.0">
+         <children>
+            <GridPane fx:id="shipboardContainer" maxHeight="620.0" maxWidth="900.0" minHeight="620.0" minWidth="900.0" prefHeight="620.0" prefWidth="900.0" />
+
+            <VBox minWidth="270.0" prefWidth="270.0" spacing="15.0" style="-fx-background-color: #f0f0f0; -fx-border-color: #cccccc; -fx-border-width: 1; -fx-padding: 20;">
+               <children>
+                  <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Cabin Management" />
+                  
+                  <Separator />
+
+                  <VBox spacing="10.0" style="-fx-background-color: white; -fx-padding: 10; -fx-border-radius: 5;">
+                     <children>
+                        <Label style="-fx-font-weight: bold;" text="Selected Component" />
+                        <Label fx:id="selectedComponentName" text="None selected" />
+                        <Label fx:id="selectedComponentDetails" style="-fx-text-fill: #666666; -fx-font-style: italic;" text="Click on a component to see details" wrapText="true" />
+                     </children>
+                  </VBox>
+                  
+                  <Separator />
+
+                  <VBox spacing="10.0" style="-fx-background-color: white; -fx-padding: 10; -fx-border-radius: 5;">
+                     <children>
+                        <Label style="-fx-font-weight: bold;" text="Cabin Statistics" />
+                        <Label fx:id="totalAstronautsInfo" text="Total astronauts: 0" />
+                        <Label fx:id="totalAliensInfo" text="Total aliens: 0" />
+                        <Label style="-fx-font-weight: bold; -fx-padding: 10 0 5 0;" text="Remaining to remove:" />
+                        <Label fx:id="remainingToRemoveLabel" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #d32f2f;" text="0" />
+                     </children>
+                  </VBox>
+                  
+                  <Separator />
+                  <VBox spacing="10.0">
+                     <children>
+                        <Label style="-fx-text-fill: #666666; -fx-font-style: italic; -fx-text-alignment: center;" text="Click on Cabins to manage crew members" wrapText="true" />
+                        <Button fx:id="finishButton" prefWidth="250.0" style="-fx-background-color: #45b7d1; -fx-text-fill: white; -fx-font-size: 14px;" text="Finish Management" />
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </center>
+</fx:root> 

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.Pane?>
+<fx:root xmlns:fx="http://javafx.com/fxml/1"
+         xmlns="http://javafx.com/javafx/21.0.7"
+         fx:controller="it.polimi.ingsw.view.gui.ConstructionPhaseView"
+         type="GridPane"
+         alignment="CENTER"
+         stylesheets="@constructionPhaseCss.css"
+>
+    <columnConstraints>
+        <ColumnConstraints hgrow="ALWAYS" percentWidth="33.33" />
+        <ColumnConstraints hgrow="ALWAYS" percentWidth="33.33" />
+        <ColumnConstraints hgrow="ALWAYS" percentWidth="33.33" />
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints vgrow="ALWAYS" percentHeight="33.33" />
+        <RowConstraints vgrow="ALWAYS" percentHeight="33.33" />
+        <RowConstraints vgrow="ALWAYS" percentHeight="33.34" />
+    </rowConstraints>
+    <GridPane fx:id="shipBoard1" GridPane.columnIndex="0" GridPane.rowIndex="0"  styleClass="shipboard-grid"  />
+    <GridPane fx:id="shipBoard2" GridPane.columnIndex="1" GridPane.rowIndex="0"  styleClass="shipboard-grid" />
+    <GridPane fx:id="shipBoard3" GridPane.columnIndex="2" GridPane.rowIndex="0"  styleClass="shipboard-grid" />
+<Pane fx:id="Support" GridPane.rowIndex="1" GridPane.rowSpan="2" GridPane.columnIndex="0"
+      />
+<GridPane fx:id="shipBoard4" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.rowIndex="1" GridPane.rowSpan="2"
+          styleClass="shipboard-grid"
+        />
+</fx:root>

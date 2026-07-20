@@ -1,0 +1,1004 @@
+{
+  "components":
+    [
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["Universal", "Single", "Double", "None"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["Universal", "Double", "None", "None"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["Universal", "Double", "Single", "None"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["Double", "Single", "Double", "Single"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["Universal", "None", "None", "Single"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["Universal", "Single", "Single", "Single"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["Universal", "Double", "Double", "Double"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["None", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["None", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["None", "Universal", "None", "Universal"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 2,
+        "connections": ["Universal", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 3,
+        "connections": ["Single", "None", "Double", "None"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 3,
+        "connections": ["Single", "Single", "Double", "None"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 3,
+        "connections": ["Double", "None", "None", "None"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 3,
+        "connections": ["Double", "Single", "None", "None"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 3,
+        "connections": ["Double", "Double", "Single", "None"]
+      },
+
+      {
+        "type": "Battery",
+        "remainingPower": 3,
+        "connections": ["None", "None", "None", "Single"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 2,
+        "connections": ["Double", "Single", "Universal", "None"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 2,
+        "connections": ["Double", "Single", "Universal", "Single"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 2,
+        "connections": ["Double", "Universal", "None", "Single"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 2,
+        "connections": ["None", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 2,
+        "connections": ["None", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 2,
+        "connections": ["None", "Single", "None", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 2,
+        "connections": ["None", "Double", "None", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 2,
+        "connections": ["Double", "Single", "Double", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 2,
+        "connections": ["Universal", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 3,
+        "connections": ["None", "None", "None", "Single"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 3,
+        "connections": ["Single", "None", "Single", "None"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 3,
+        "connections": ["None", "None", "None", "Double"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 3,
+        "connections": ["Double", "None", "Double", "None"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 3,
+        "connections": ["Single", "None", "Double", "Single"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 1,
+        "availableSpace": 3,
+        "connections": ["Double", "None", "Single", "Double"]
+      },
+
+      {
+        "type": "StartingCabin",
+        "color": 1,
+        "connections": ["Universal", "Universal", "Universal", "Universal"]
+      },
+
+      {
+        "type": "StartingCabin",
+        "color": 2,
+        "connections": ["Universal", "Universal", "Universal", "Universal"]
+      },
+
+
+      {
+        "type": "Cabin",
+        "connections": ["None", "None", "Universal", "Single"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Single", "Double", "Single", "Single"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Single", "Double", "Double", "Single"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Double", "None", "None", "Single"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Double", "Single", "None", "Single"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Double", "Single", "Double", "Single"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["None", "Single", "Universal", "Double"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Single", "Double", "None", "Double"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Double", "Single", "Double", "Double"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Universal", "None", "None", "Double"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["None", "Single", "None", "Universal"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["None", "Single", "Single", "Universal"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["None", "Double", "None", "Universal"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Single", "None", "Single", "Universal"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Single", "None", "Double", "Universal"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Double", "None", "Double", "Universal"]
+      },
+
+      {
+        "type": "Cabin",
+        "connections": ["Double", "Double", "None", "Universal"]
+      },
+
+      {
+        "type": "StartingCabin",
+        "color": 4,
+        "connections": ["Universal", "Universal", "Universal", "Universal"]
+      },
+
+      {
+        "type": "Tube",
+        "connections": ["Universal", "Universal", "None", "Single"]
+      },
+
+      {
+        "type": "Tube",
+        "connections": ["Single", "Universal", "None", "Universal"]
+      },
+
+      {
+        "type": "Tube",
+        "connections": ["Single", "Universal", "Single", "Universal"]
+      },
+
+      {
+        "type": "Tube",
+        "connections": ["Single", "Universal", "Double", "Universal"]
+      },
+
+      {
+        "type": "Tube",
+        "connections": ["Double", "Universal", "None", "Universal"]
+      },
+
+      {
+        "type": "Tube",
+        "connections": ["Universal", "Single", "Double", "Universal"]
+      },
+
+      {
+        "type": "Tube",
+        "connections": ["Universal", "Double", "None", "Universal"]
+      },
+
+      {
+        "type": "Tube",
+        "connections": ["Universal", "Double", "Double", "Universal"]
+      },
+
+      {
+        "type": "StartingCabin",
+        "color": 3,
+        "connections": ["Universal", "Universal", "Universal", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 4,
+        "availableSpace": 1,
+        "connections": ["None", "Double", "Single", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 4,
+        "availableSpace": 1,
+        "connections": ["None", "Universal", "None", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 4,
+        "availableSpace": 1,
+        "connections": ["Single", "Single", "Single", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 4,
+        "availableSpace": 1,
+        "connections": ["Double", "Single", "None", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 4,
+        "availableSpace": 1,
+        "connections": ["Double", "Double", "Double", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 4,
+        "availableSpace": 1,
+        "connections": ["Universal", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 4,
+        "availableSpace": 2,
+        "connections": ["None", "None", "None", "Single"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 4,
+        "availableSpace": 2,
+        "connections": ["None", "Double", "None", "Single"]
+      },
+
+      {
+        "type": "Storage",
+        "color": 4,
+        "availableSpace": 2,
+        "connections": ["None", "None", "None", "Double"]
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["None", "Universal", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["None", "Universal", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Single", "None", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Single", "None", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Single", "Single", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Double", "None", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Double", "None", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Double", "Universal", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Universal", "Double", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["None", "Universal", "Special", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Double", "Single", "Special", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Universal", "None", "Special", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Universal", "Double", "Special", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["None", "Single", "Special", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Single", "Double", "Special", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Double", "None", "Special", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Universal", "Single", "Special", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["None", "None", "Special", "Universal"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["None", "None", "Special", "Universal"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["None", "Double", "Special", "Universal"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 1,
+        "connections": ["Single", "None", "Special", "Universal"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 0,
+        "connections": ["Single", "None", "Special", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 0,
+        "connections": ["Single", "Universal", "Special", "None"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 0,
+        "connections": ["Double", "None", "Special", "None"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 0,
+        "connections": ["Universal", "Single", "Special", "None"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 0,
+        "connections": ["Single", "Single", "Special", "Single"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 0,
+        "connections": ["Double", "Double", "Special", "Double"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 0,
+        "connections": ["Universal", "None", "Special", "Double"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 0,
+        "connections": ["None", "Universal", "Special", "Universal"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Engine",
+        "baseSpeed": 0,
+        "connections": ["Double", "None", "Special", "Universal"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "Single", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "Single", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "Double", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "Double", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Single", "None", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Single", "Double", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Single", "Universal", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Double", "None", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Double", "Single", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Double", "Universal", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Universal", "Single", "None"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "None", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "Double", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "Universal", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Single", "Single", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Double", "Universal", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Universal", "None", "Single"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "None", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "Single", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "Universal", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Single", "None", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Single", "Universal", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Double", "Double", "Double"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "None", "Double", "Universal"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 1,
+        "connections": ["Special", "Double", "None", "Universal"],
+        "BatteryConsumption": 0
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "None", "Single", "None"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "None", "Double", "None"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "Single", "Universal", "None"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "Universal", "None", "None"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "Universal", "Double", "None"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "Single", "Double", "Single"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "Double", "None", "Single"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "None", "Universal", "Double"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "Double", "Single", "Double"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "None", "None", "Universal"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "Cannon",
+        "basePower": 0,
+        "connections": ["Special", "None", "Single", "Universal"],
+        "BatteryConsumption": 1
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Speed",
+        "connections": ["Single", "Single", "None", "Single"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Speed",
+        "connections": ["Double", "Single", "None", "Single"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Speed",
+        "connections": ["None", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Speed",
+        "connections": ["None", "None", "Single", "Universal"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Speed",
+        "connections": ["None", "Double", "None", "Universal"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Speed",
+        "connections": ["Single", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Power",
+        "connections": ["Single", "Double", "None", "Double"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Power",
+        "connections": ["Double", "Double", "None", "Double"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Power",
+        "connections": ["None", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Power",
+        "connections": ["None", "None", "Double", "Universal"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Power",
+        "connections": ["None", "Single", "None", "Universal"]
+      },
+
+      {
+        "type": "LifeSuppSys",
+        "color": "Power",
+        "connections": ["Double", "None", "None", "Universal"]
+      },
+
+      {
+        "type": "Shield",
+        "connections": ["None", "Single", "Universal", "Single"]
+      },
+
+      {
+        "type": "Shield",
+        "connections": ["Single", "None", "Single", "Single"]
+      },
+
+      {
+        "type": "Shield",
+        "connections": ["Double", "Single", "Double", "Single"]
+      },
+
+      {
+        "type": "Shield",
+        "connections": ["None", "None", "Universal", "Double"]
+      },
+
+      {
+        "type": "Shield",
+        "connections": ["None", "Double", "Double", "Double"]
+      },
+
+      {
+        "type": "Shield",
+        "connections": ["Single", "Double", "Single", "Double"]
+      },
+
+      {
+        "type": "Shield",
+        "connections": ["None", "None", "Single", "Universal"]
+      },
+
+      {
+        "type": "Shield",
+        "connections": ["None", "Double", "Double", "Universal"]
+      },
+
+      {
+        "type": "Empty",
+        "connections": ["None", "None", "None", "None"]
+      }
+
+    ]
+}

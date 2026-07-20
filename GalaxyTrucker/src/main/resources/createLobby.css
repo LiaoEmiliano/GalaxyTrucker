@@ -1,0 +1,6 @@
+.pane{
+    -fx-background-image: url("/cardboard/backGroundStart.jpg");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-background-size: cover;
+}

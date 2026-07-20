@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<fx:root type="GridPane" xmlns:fx="http://javafx.com/fxml/1"
+         xmlns="http://javafx.com/javafx/21.0.7"
+         fx:controller="it.polimi.ingsw.view.gui.PrepareActionPhase"
+         styleClass="pane"
+         stylesheets="@joinLobbyCss.css"
+>
+    <columnConstraints>
+        <ColumnConstraints percentWidth="80.0" />
+        <ColumnConstraints percentWidth="20.0"/>
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints percentHeight="20" vgrow="SOMETIMES"/>
+        <RowConstraints percentHeight="20" vgrow="SOMETIMES"/>
+        <RowConstraints percentHeight="20" vgrow="SOMETIMES"/>
+        <RowConstraints percentHeight="20" vgrow="SOMETIMES"/>
+        <RowConstraints percentHeight="20" vgrow="SOMETIMES"/>
+    </rowConstraints>
+    <GridPane fx:id="shipboardBuilderGridPane" GridPane.rowSpan="5" />
+    <ComboBox fx:id="speedCombo" prefWidth="150.0" promptText="speed" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+    <ComboBox fx:id="powerCombo" prefWidth="150.0" promptText="power" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+    <Button fx:id="chooseButton" mnemonicParsing="false" text="choose" GridPane.columnIndex="1"
+            GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="CENTER"/>
+</fx:root>

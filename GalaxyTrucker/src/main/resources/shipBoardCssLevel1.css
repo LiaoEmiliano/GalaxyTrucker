@@ -1,0 +1,25 @@
+.shipBoard {
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center ;
+    -fx-background-size: cover;
+
+}
+.shipBoard1 {
+    -fx-background-image: url("/cardboard/cardboard-1b.jpg");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center ;
+    -fx-background-size: contain;
+
+}
+
+.shipBoard2 {
+    -fx-background-image: url("/cardboard/cardboard-1.jpg");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center ;
+    -fx-background-size: cover;
+}
+
+.shipBoard StackPane {
+    -fx-border-color: darkgray;
+    -fx-border-style: dashed;
+}

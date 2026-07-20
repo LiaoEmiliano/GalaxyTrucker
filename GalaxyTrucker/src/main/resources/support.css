@@ -1,0 +1,17 @@
+.component-cell {
+    -fx-border-color: #A9A9A9;
+    -fx-border-width: 1px;
+    -fx-border-style: solid;
+    -fx-background-image: url("/cardboard/backGround2.jpg");
+}
+
+.pane{
+    -fx-background-color:#A9A9A9;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-background-size: cover;
+}
+
+.component-cell:empty {
+    -fx-background-image: url("/cardboard/backGround2.jpg");
+}

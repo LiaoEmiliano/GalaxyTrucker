@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+
+
+<?import javafx.scene.layout.Pane?>
+<fx:root
+        type="GridPane" xmlns:fx="http://javafx.com/fxml/1"
+        xmlns="http://javafx.com/javafx/21.0.7"
+        fx:controller="it.polimi.ingsw.view.gui.builder.ShipBoardBuilder"
+        styleClass="shipBoard"
+        stylesheets="@shipBoardCssLevel1.css"
+        id="shipBoardRootGrid" >
+        <columnConstraints>
+            <ColumnConstraints hgrow="NEVER" percentWidth="4.75"/>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="91.0"/>
+            <ColumnConstraints hgrow="NEVER" percentWidth="4.25"/>
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints vgrow="NEVER" percentHeight="4.5"/>
+            <RowConstraints vgrow="ALWAYS" percentHeight="90.0"/>
+            <RowConstraints vgrow="NEVER" percentHeight="4.5"/>
+        </rowConstraints>
+
+    <GridPane fx:id="shipBoardGridPane" GridPane.rowIndex="1" GridPane.columnIndex="1">
+        <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES"  percentWidth="14.2857" />
+            <ColumnConstraints hgrow="SOMETIMES"  percentWidth="14.2857" />
+            <ColumnConstraints hgrow="SOMETIMES"  percentWidth="14.2857" />
+            <ColumnConstraints hgrow="SOMETIMES"  percentWidth="14.2857" />
+            <ColumnConstraints hgrow="SOMETIMES" percentWidth="14.2857" />
+            <ColumnConstraints hgrow="SOMETIMES"  percentWidth="14.2857" />
+            <ColumnConstraints hgrow="SOMETIMES"  percentWidth="14.2857"/>
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints vgrow="SOMETIMES"  percentHeight="20"/>
+            <RowConstraints vgrow="SOMETIMES"  percentHeight="20"/>
+            <RowConstraints vgrow="SOMETIMES"  percentHeight="20"/>
+            <RowConstraints vgrow="SOMETIMES"  percentHeight="20"/>
+            <RowConstraints vgrow="SOMETIMES"  percentHeight="20" />
+        </rowConstraints>
+        <Pane fx:id="Pane0_0" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+        <Pane fx:id="Pane0_2" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+        <Pane fx:id="Pane0_3" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <Pane fx:id="Pane0_4" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <Pane fx:id="Pane1_2" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        <Pane fx:id="Pane1_3"  GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        <Pane fx:id="Pane1_4"  GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+        <Pane fx:id="Pane1_1"  GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <Pane fx:id="Pane2_0"  GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <Pane fx:id="Pane2_1"  GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+        <Pane fx:id="Pane2_2"  GridPane.columnIndex="2" GridPane.rowIndex="2"/>
+        <Pane fx:id="Pane2_3"  GridPane.columnIndex="2" GridPane.rowIndex="3" />
+        <Pane fx:id="Pane2_4"  GridPane.columnIndex="2" GridPane.rowIndex="4"/>
+        <Pane fx:id="Pane3_0"  GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+        <Pane fx:id="Pane3_1"  GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+        <Pane fx:id="Pane3_2"  GridPane.columnIndex="3" GridPane.rowIndex="2"/>
+        <Pane fx:id="Pane3_3"  GridPane.columnIndex="3" GridPane.rowIndex="3"/>
+        <Pane fx:id="Pane4_0"  GridPane.columnIndex="4" GridPane.rowIndex="0"/>
+        <Pane fx:id="Pane4_1"  GridPane.columnIndex="4" GridPane.rowIndex="1"/>
+        <Pane fx:id="Pane4_2"  GridPane.columnIndex="4" GridPane.rowIndex="2"/>
+        <Pane fx:id="Pane4_3"  GridPane.columnIndex="4" GridPane.rowIndex="3"/>
+        <Pane fx:id="Pane4_4"  GridPane.columnIndex="4" GridPane.rowIndex="4"/>
+        <Pane fx:id="Pane5_1"  GridPane.columnIndex="5" GridPane.rowIndex="1"/>
+        <Pane fx:id="Pane5_2" GridPane.columnIndex="5" GridPane.rowIndex="2"/>
+        <Pane fx:id="Pane5_3" GridPane.columnIndex="5" GridPane.rowIndex="3"/>
+        <Pane fx:id="Pane5_4"  GridPane.columnIndex="5" GridPane.rowIndex="4"/>
+        <Pane fx:id="Pane6_2"  GridPane.columnIndex="6" GridPane.rowIndex="2"/>
+        <Pane fx:id="Pane6_3"  GridPane.columnIndex="6" GridPane.rowIndex="3"/>
+        <Pane fx:id="Pane6_4" GridPane.columnIndex="6" GridPane.rowIndex="4"/>
+        <StackPane fx:id="stackPane5_0" GridPane.columnIndex="5" GridPane.rowIndex="0"/>
+        <StackPane fx:id="stackPane6_0"  GridPane.columnIndex="6" GridPane.rowIndex="0"/>
+    </GridPane>
+
+</fx:root>

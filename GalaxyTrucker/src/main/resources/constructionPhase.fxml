@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Button?>
+<fx:root xmlns:fx="http://javafx.com/fxml/1"
+         xmlns="http://javafx.com/javafx/21.0.7"
+         fx:controller="it.polimi.ingsw.view.gui.ConstructionPhaseView"
+         type="GridPane"
+         alignment="CENTER"
+         stylesheets="@constructionPhaseCss.css"
+>
+    <columnConstraints>
+        <ColumnConstraints hgrow="SOMETIMES" percentWidth="33.33"/>
+        <ColumnConstraints hgrow="SOMETIMES"  percentWidth="33.33" />
+        <ColumnConstraints hgrow="SOMETIMES" percentWidth="33.34"/>
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints percentHeight="34.0" vgrow="SOMETIMES"/>
+        <RowConstraints percentHeight="21.0" vgrow="SOMETIMES"/>
+        <RowConstraints percentHeight="25.0" vgrow="SOMETIMES"/>
+        <RowConstraints percentHeight="20.0" vgrow="SOMETIMES"/>
+    </rowConstraints>
+    <GridPane fx:id="shipBoard4" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.rowIndex="1"
+              GridPane.rowSpan="3" styleClass="shipboard-grid"/>
+    <GridPane fx:id="shipBoard1"  GridPane.columnIndex="0" GridPane.rowIndex="0"  styleClass="shipboard-grid" />
+    <GridPane fx:id="shipBoard2"  GridPane.columnIndex="1" GridPane.rowIndex="0" styleClass="shipboard-grid" />
+    <GridPane fx:id="shipBoard3"  GridPane.columnIndex="2" GridPane.rowIndex="0" styleClass="shipboard-grid" />
+    <Pane fx:id="Support"  GridPane.columnIndex="0" GridPane.rowIndex="1" GridPane.rowSpan="2"/>
+    <ScrollPane  GridPane.columnIndex="0" GridPane.rowIndex="3">
+        <GridPane fx:id="Card">
+            <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" percentWidth="10.0"/>
+                <ColumnConstraints hgrow="SOMETIMES" percentWidth="30.0"/>
+                <ColumnConstraints hgrow="SOMETIMES" percentWidth="30.0"/>
+                <ColumnConstraints hgrow="SOMETIMES" percentWidth="30.0"/>
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints percentHeight="33.33" vgrow="SOMETIMES"/>
+                <RowConstraints percentHeight="33.33" vgrow="SOMETIMES"/>
+                <RowConstraints percentHeight="33.33" vgrow="SOMETIMES"/>
+            </rowConstraints>
+        </GridPane>
+
+    </ScrollPane>
+</fx:root>

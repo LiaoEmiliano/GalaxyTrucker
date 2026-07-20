@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.scene.layout.Pane?>
+
+<?import javafx.scene.shape.Circle?>
+<fx:root type="Pane" xmlns="http://javafx.com/javafx/23.0.1"
+         fx:id="paneFlyBoard"
+         xmlns:fx="http://javafx.com/fxml/1" fx:controller="it.polimi.ingsw.view.gui.flyBoardsElements.RouteLevelTwo">
+    <children>
+        <Circle fx:id="c0" fill="RED" layoutX="685.0" layoutY="215.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c1" fill="RED" layoutX="760.0" layoutY="245.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c2" fill="RED" layoutX="818.0" layoutY="290.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c3" fill="RED" layoutX="865.0" layoutY="355.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c4" fill="RED" layoutX="860.0" layoutY="460.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c5" fill="RED" layoutX="813.0" layoutY="512.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c6" fill="RED" layoutX="745.0" layoutY="553.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c7" fill="RED" layoutX="668.0" layoutY="582.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c8" fill="RED" layoutX="600.0" layoutY="595.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c9" fill="RED" layoutX="530.0" layoutY="605.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c10" fill="RED" layoutX="450" layoutY="605.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c11" fill="RED" layoutX="380" layoutY="600.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c12" fill="RED" layoutX="310" layoutY="585.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c13" fill="RED" layoutX="240" layoutY="550.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c14" fill="RED" layoutX="173" layoutY="505.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c15" fill="RED" layoutX="125" layoutY="435" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c16" fill="RED" layoutX="120.0" layoutY="345.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c17" fill="RED" layoutX="170.0" layoutY="280.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c18" fill="RED" layoutX="240" layoutY="235.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c19" fill="RED" layoutX="310" layoutY="212.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c20" fill="RED" layoutX="380" layoutY="200.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c21" fill="RED" layoutX="455" layoutY="180.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c22" fill="RED" layoutX="540" layoutY="185.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+        <Circle fx:id="c23" fill="RED" layoutX="610" layoutY="195.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+    </children>
+</fx:root>

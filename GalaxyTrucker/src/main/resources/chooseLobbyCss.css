@@ -1,0 +1,25 @@
+.pane{
+    -fx-background-image: url("/cardboard/initial.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-background-size: cover;
+}
+.game-title {
+    -fx-font-size: 80px;
+    -fx-font-family: "Impact", "Arial Black", sans-serif;
+    -fx-text-fill: #FFD700;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 15, 0.5, 0, 0);
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-padding: 0 0 20px 0;
+}
+
+#CreateLobby, #Join {
+    -fx-background-color: linear-gradient(#4d94ff, #3366cc);
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-color: #1a477f;
+    -fx-border-width: 2;
+}

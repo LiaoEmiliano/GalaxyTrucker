@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+
+
+<?import javafx.scene.control.Label?>
+<fx:root type="GridPane" fx:id="ChooseLobbyView"
+         xmlns="http://javafx.com/javafx/21.0.7"
+         xmlns:fx="http://javafx.com/fxml/1"
+         styleClass="pane"
+         stylesheets="@chooseLobbyCss.css"
+         fx:controller="it.polimi.ingsw.view.gui.ChooseLobbyView"
+            >
+        <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" />
+            <ColumnConstraints hgrow="SOMETIMES" />
+            <ColumnConstraints hgrow="SOMETIMES" />
+            <ColumnConstraints hgrow="SOMETIMES" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints  vgrow="SOMETIMES"/>
+            <RowConstraints  vgrow="SOMETIMES"/>
+            <RowConstraints  vgrow="SOMETIMES"/>
+            <RowConstraints  vgrow="SOMETIMES"/>
+            <RowConstraints  vgrow="SOMETIMES"/>
+            <RowConstraints  vgrow="SOMETIMES"/>
+            <RowConstraints  vgrow="SOMETIMES"/>
+            <RowConstraints  vgrow="SOMETIMES"/>
+        </rowConstraints>
+    <Label text="Galaxy Trucker"
+           GridPane.columnIndex="0" GridPane.rowIndex="0"
+           GridPane.columnSpan="4" GridPane.rowSpan="1" GridPane.halignment="CENTER" GridPane.valignment="CENTER"
+           styleClass="game-title" />
+        <Button fx:id="CreateLobby" mnemonicParsing="false" text=" Create Lobby" GridPane.columnIndex="3"
+                GridPane.halignment="CENTER" GridPane.rowIndex="4" GridPane.valignment="CENTER"/>
+        <Button fx:id="Join" mnemonicParsing="false" text="Join lobby" GridPane.columnIndex="3"
+                GridPane.halignment="CENTER" GridPane.rowIndex="5" GridPane.valignment="CENTER"/>
+</fx:root>
